@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NanoERa Microgreens — India's Microgreens Marketplace</title>
+<meta name="description" content="NanoERa Microgreens connects growers, restaurants and households across India. Explore microgreens varieties, nutrition information, recipes and grower training.">
+<meta property="og:title" content="NanoERa Microgreens — India's Freshest Microgreens Marketplace">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#12372A;--leaf:#4E9A3F;--ivory:#FAF6EC;--beige:#E9DFC8;--gold:#D9A520;--ink:#1B2A22;--mute:#5B6B60}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:400 17px/1.65 Figtree,system-ui,sans-serif;background:var(--ivory);color:var(--ink)}
+a{color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:9;background:var(--ivory);border-bottom:1px solid var(--beige);display:flex;align-items:center;justify-content:space-between;padding:12px 5vw}
+.logo{font:700 22px Fraunces,serif;color:var(--forest);text-decoration:none}.logo b{color:var(--leaf)}
+nav{display:flex;gap:20px}nav a{text-decoration:none;font-size:15px;font-weight:500}nav a:hover{color:var(--leaf)}
+.bg{display:none;background:none;border:0;font-size:24px}
+.btn{display:inline-block;border:2px solid var(--forest);background:none;color:var(--forest);padding:11px 24px;border-radius:999px;font:600 15px Figtree;text-decoration:none;cursor:pointer}
+.btn.p{background:var(--leaf);border-color:var(--leaf);color:#fff}.btn.w{border-color:#fff;color:#fff}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero .ph{position:absolute;inset:0;border-radius:0}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0a2318ee,#0a231820 70%)}
+.hero div.t{position:relative;z-index:2;padding:0 5vw 9vh;max-width:760px}
+h1,h2,h3{font-family:Fraunces,serif;color:var(--forest);line-height:1.15}.hero h1{color:#fff;font-size:clamp(38px,6vw,70px);margin-bottom:14px}.hero p{font-size:19px;margin-bottom:26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:90px 5vw}.alt{background:#fff}.dk{background:var(--forest);color:#fff}.dk h2,.dk h3{color:#fff}
+.in{max-width:1180px;margin:auto}h2{font-size:clamp(30px,4vw,46px);margin-bottom:12px}.sub{color:var(--mute);max-width:62ch;margin-bottom:36px}.dk .sub{color:#cfe0d3}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}.g3{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:var(--ivory);border-radius:18px;overflow:hidden;border:1px solid var(--beige);transition:transform .25s}.card:hover{transform:translateY(-4px)}.dk .card{background:#1a4a38;border-color:#2a5f49}
+.card .ph{aspect-ratio:4/3;border-radius:0}.card div.b{padding:14px 16px 18px}.card h3{font-size:19px;margin-bottom:4px}.card p{font-size:14.5px;color:var(--mute)}.dk .card p{color:#cfe0d3}
+.ph{display:grid;place-items:center;text-align:center;font-size:13px;color:#2f5a3a;background:linear-gradient(135deg,#cfe6c3,#9fcf8d);overflow:hidden}
+.ph svg{display:block}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.chip{border:1px solid var(--forest);background:none;border-radius:999px;padding:5px 14px;cursor:pointer;font:500 14px Figtree}.chip.on{background:var(--forest);color:#fff}
+.empty{border:2px dashed var(--leaf);border-radius:18px;padding:34px;text-align:center;background:var(--ivory)}.empty p{max-width:56ch;margin:8px auto 18px;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.steps .ph{aspect-ratio:1;border-radius:50%;margin-bottom:8px}.steps div{text-align:center;font:600 17px Fraunces}
+.note{font-size:13.5px;color:var(--mute);margin-top:22px;max-width:80ch}.dk .note{color:#cfe0d3}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:720px}form label{display:grid;gap:4px;font-size:14px;font-weight:500}.f{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:11px 12px;border:1px solid #c9bfa5;border-radius:10px;background:#fff;color:var(--ink)}
+.ok{padding:16px;border-left:4px solid var(--leaf);background:#fff;color:var(--ink)}
+footer{background:#0b2419;color:#cfe0d3;padding:50px 5vw;font-size:14px}footer .in{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+@media(max-width:860px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ivory);flex-direction:column;gap:0;border-bottom:1px solid var(--beige)}nav.o{display:flex}nav a{padding:14px 5vw}.bg{display:block}.steps{grid-template-columns:repeat(2,1fr)}form{grid-template-columns:1fr}section{padding:60px 5vw}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style></head><body>
+<form name="grower" data-netlify="true" hidden><input name="name"><input name="farm"><input name="city"><input name="phone"><input name="email"><input name="varieties"><textarea name="area"></textarea></form>
+<form name="newsletter" data-netlify="true" hidden><input name="email"></form>
+<form name="enquiry" data-netlify="true" hidden><input name="name"><input name="phone"><input name="email"><textarea name="items"></textarea></form>
+<header><a class="logo" href="#top">NanoERa <b>Microgreens</b></a><button class="bg" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#top">Home</a><a href="#shop">Shop</a><a href="#varieties">Varieties</a><a href="#nutrition">Nutrition Lab</a><a href="#growers">Growers</a><a href="#academy">Academy</a><a href="#recipes">Recipes</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<div class="hero"><div class="ph" data-k="hero" data-l="Hero photo" data-a="Young microgreen seedlings growing in black planting trays"></div><div class="t"><h1>India’s Freshest Microgreens Marketplace</h1><p>Discover local growers. Explore nutrient-rich greens. Bring freshness to your everyday food.</p><div class="row"><a class="btn p" href="#varieties">Explore Microgreens</a><a class="btn w" href="#growers">Become a Grower</a></div></div></div>
+<section id="varieties"><div class="in"><h2>Ten varieties to discover</h2><p class="sub">Each microgreen has its own flavour, colour and texture. Tap a variety to see matching products from verified growers.</p><div class="grid" id="vg"></div></div></section>
+<section id="shop" class="alt"><div class="in"><h2>Shop fresh, local</h2><p class="sub">Fresh produce is fulfilled locally, so availability depends on each grower’s actual service area.</p><div class="chips" id="chips"></div><div class="grid g3" id="pg"></div><div id="eb"></div></div></section>
+<section id="nutrition" class="dk"><div class="in"><h2>Small Greens. Fascinating Nutrition.</h2><p class="sub">Microgreens are young vegetable and herb seedlings eaten as a fresh food. Early laboratory research suggests some varieties contain higher concentrations of certain vitamins and carotenoids than mature leaves.</p><div class="grid" id="ng"></div>
+<p class="note">Reference: Xiao Z. et al. (2012), “Assessment of vitamin and carotenoid concentrations of emerging food products: edible microgreens,” Journal of Agricultural and Food Chemistry. Nutrient content varies by variety, growing conditions and harvest time. Microgreens are a food, not a treatment: they do not cure disease and no specific health outcome is guaranteed. Nutrient values for specific products will be shown only when supplied by growers or labs.</p></div></section>
+<section id="growers"><div class="in"><h2>Meet the growers</h2><p class="sub">Urban farms, hydroponic units and indoor vertical farms across India.</p>
+<div class="empty"><h3>No verified growers are listed yet</h3><p>We only show growers we have verified. Grower profiles with photos, city, varieties and service area will appear here as growers join.</p></div>
+<h3 style="margin:44px 0 14px">Become a grower</h3><div id="gf"></div></div></section>
+<section id="journey" class="alt"><div class="in"><h2>Farm to table</h2><p class="sub">Grow → Harvest → Pack → Deliver → Enjoy</p><div class="steps" id="st"></div></div></section>
+<section id="recipes"><div class="in"><h2>Recipe inspiration</h2><p class="sub">Ideas for bringing microgreens into everyday meals. Full recipes will be added.</p><div class="grid g3" id="rg"></div></div></section>
+<section id="academy" class="alt"><div class="in"><h2>Microgreens Academy</h2><p class="sub">Learning resources for home growers and commercial farms. Guides are being prepared.</p><div class="grid" id="ag"></div></div></section>
+<section id="contact" class="dk"><div class="in"><h2>Join the NanoERa community</h2><p class="sub">Get updates on new growers, varieties and guides.</p><div id="nf"></div></div></section>
+</main>
+<footer><div class="in"><div><b style="color:#fff">NanoERa Microgreens</b><br>India’s Microgreens Marketplace</div><div>Contact details: <i>to be added</i><br>Nutrition information is educational and not medical advice.</div></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+const V=[["Broccoli","broccoli","Mild, fresh, slightly peppery"],["Red cabbage","red-cabbage","Crisp, vivid purple stems"],["Radish","radish","Spicy and bright"],["Sunflower shoots","sunflower","Nutty and crunchy"],["Pea shoots","pea-shoots","Sweet, tender, garden-fresh"],["Amaranth","amaranth","Earthy with deep magenta colour"],["Wheatgrass","wheatgrass","Grassy; usually juiced"],["Mustard","mustard","Sharp, warm bite"],["Beetroot","beetroot","Mild, earthy, red stems"],["Coriander","coriander","Aromatic herbal flavour"]];
+const N=[["Vitamins and minerals","nutrition-vitamins","Young greens can be a source of several vitamins and minerals."],["Antioxidants and phytochemicals","nutrition-antioxidants","Many colourful varieties contain plant compounds such as carotenoids."],["Plant-based nutrition","nutrition-plant","Easy to add to vegetarian and vegan meals."],["Fresh food, everyday wellness","nutrition-wellness","A fresh addition to a varied, balanced diet."]];
+const S=[["Grow","step-grow"],["Harvest","step-harvest"],["Pack","step-pack"],["Deliver","step-deliver"],["Enjoy","step-enjoy"]];
+const R=[["Microgreens salad bowl","recipe-salad"],["Microgreens sandwich","recipe-sandwich"],["Smoothie bowl","recipe-smoothie"],["Microgreens soup topper","recipe-soup"],["Healthy breakfast plate","recipe-breakfast"],["Restaurant-style gourmet dish","recipe-gourmet"]];
+const A=[["Beginner growing guide","academy-beginner"],["Commercial microgreens farming","academy-commercial"],["Cultivation techniques","academy-techniques"],["Harvesting and storage","academy-storage"],["Nutrition education","academy-nutrition"],["Grower training","academy-training"]];
+// PRODUCTS: add VERIFIED listings only. {id,variety,grower,city,pack,price,available,harvest,serves,photo}
+const PRODUCTS=[];
+const ph=(k,l,alt)=>`<div class="ph" data-k="${k}" data-l="${l}" data-a="${alt||l}"></div>`;
+const card=(t,k,d,x="")=>`<article class="card" ${x}>${ph(k,"Photo: "+t,t)}<div class="b"><h3>${t}</h3>${d?`<p>${d}</p>`:""}</div></article>`;
+$("#vg").innerHTML=V.map(v=>card(v[0]+" microgreens",v[1],v[2],`style="cursor:pointer" tabindex="0" role="button" data-v="${v[0]}"`)).join("");
+$("#ng").innerHTML=N.map(n=>card(n[0],n[1],n[2])).join("");
+$("#rg").innerHTML=R.map(r=>card(r[0],r[1],"")).join("");
+$("#ag").innerHTML=A.map(a=>card(a[0],a[1],"Coming soon")).join("");
+$("#st").innerHTML=S.map(s=>`<div>${ph(s[1],s[0],s[0])}${s[0]}</div>`).join("");
+const PAL={broccoli:["#7FBF5A","#2E7D32"],"red-cabbage":["#B03A8C","#6A2C8F"],radish:["#E8527A","#3E9B4A"],sunflower:["#C9D86A","#4E9A3F"],"pea-shoots":["#9BD36B","#58A83A"],amaranth:["#C2185B","#7B1FA2"],wheatgrass:["#8BC34A","#558B2F"],mustard:["#CDDC39","#7CB342"],beetroot:["#D32F5F","#2E7D32"],coriander:["#66BB6A","#2E7D32"]},ALL=Object.values(PAL);
+function art(k,W,H,rows,n,sc){let s=[...k].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7)||7;const r=()=>(s=s*16807%2147483647)/2147483647,P=PAL[k],hue=85+r()*45;
+let o=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true"><defs><linearGradient id="g${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(${hue},55%,92%)"/><stop offset="1" stop-color="hsl(${hue},40%,74%)"/></linearGradient><radialGradient id="s${k}"><stop offset="0" stop-color="#fff6c8" stop-opacity=".95"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient></defs><rect width="${W}" height="${H}" fill="url(#g${k})"/><circle cx="${W*.8}" cy="${H*.15}" r="${H*.5}" fill="url(#s${k})"/>`;
+for(let j=0;j<rows;j++){const b=H*(rows==1?.74:.5+j*.17);o+=`<rect x="${W*.04}" y="${b}" width="${W*.92}" height="${H*.12}" rx="6" fill="#6b4a2f"/><rect x="${W*.04}" y="${b}" width="${W*.92}" height="${H*.03}" fill="#4a3322"/>`;
+for(let i=0;i<n;i++){const x=W*.06+r()*W*.88,c=P||ALL[r()*ALL.length|0],h=(40+r()*50)*sc,l=(r()-.5)*14*sc,t=b-h;
+o+=`<path d="M${x} ${b}Q${x+l} ${b-h/2} ${x+l} ${t}" stroke="${c[0]}" stroke-width="${2.4*sc}" fill="none" stroke-linecap="round"/><ellipse cx="${x+l}" cy="${t}" rx="${9*sc}" ry="${4.5*sc}" fill="${c[1]}" transform="rotate(-30 ${x+l} ${t})"/><ellipse cx="${x+l}" cy="${t}" rx="${9*sc}" ry="${4.5*sc}" fill="${c[1]}" transform="rotate(30 ${x+l} ${t})"/>`}}
+return o+"</svg>"}
+const PX=(id,w)=>`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w||900}`;
+const REMOTE={hero:PX(31113012,1600),"step-grow":PX(9822752),"academy-beginner":PX(22610719),"academy-techniques":PX(7728008),"nutrition-vitamins":PX(22610726)};
+const ALT={hero:"Young microgreen seedlings growing in black planting trays","step-grow":"Young green seedlings growing in a tray","academy-beginner":"Seedlings growing in an egg box","academy-techniques":"Young seedlings growing in a tray","nutrition-vitamins":"Close-up of fresh green sprouts"};
+function img(){document.querySelectorAll(".ph[data-k]:not([data-d])").forEach(e=>{e.dataset.d=1;const i=new Image();i.alt=e.dataset.a||"";i.loading=e.closest(".hero")?"eager":"lazy";i.onload=()=>{e.textContent="";e.append(i)};let t=0;i.onerror=()=>{if(!t&&REMOTE[e.dataset.k]){t=1;i.alt=ALT[e.dataset.k]||i.alt;i.src=REMOTE[e.dataset.k];return}e.setAttribute('role','img');e.setAttribute('aria-label',e.dataset.a||e.dataset.l);e.innerHTML=e.dataset.k=='hero'?art('hero',1600,900,3,60,3.4):art(e.dataset.k,400,300,1,24,1)};i.src="images/"+e.dataset.k+".jpg"})}
+let sel="All",cart=[];
+function shop(){$("#chips").innerHTML=["All",...V.map(v=>v[0])].map(c=>`<button class="chip ${c==sel?"on":""}" data-c="${c}">${c}</button>`).join("");
+const l=PRODUCTS.filter(p=>sel=="All"||p.variety==sel);
+$("#pg").innerHTML=l.length?l.map(p=>`<article class="card">${ph(p.photo||"",p.variety,p.variety)}<div class="b"><h3>${p.variety}</h3><p>${p.grower} · ${p.city}<br>${p.pack} · ₹${p.price} · ${p.available?"In stock":"Unavailable"}${p.harvest?"<br>Harvested "+p.harvest:""}${p.serves?"<br>Delivers to: "+p.serves:""}</p>${p.available?`<button class="btn p" style="margin-top:10px" data-add="${p.id}">Add to enquiry</button>`:""}</div></article>`).join(""):`<div class="empty f" style="grid-column:1/-1"><h3>${PRODUCTS.length?"Nothing listed for "+sel+" yet":"No products are listed yet"}</h3><p>Products appear here once verified growers add them, with their own pack size, price, harvest date and delivery area.</p><a class="btn p" href="#growers">Become a grower</a></div>`;
+$("#eb").innerHTML=cart.length?`<h3 style="margin:30px 0 10px">Your enquiry (${cart.length} items)</h3><p>${cart.map(i=>PRODUCTS.find(p=>p.id==i).variety).join(", ")}</p>`+form("enquiry",[["name","Name",1],["phone","Phone",1],["email","Email"]],"items"):"";img()}
+function form(n,f,hidden,btn="Send"){return`<form data-n="${n}">${f.map(([k,l,r,t])=>`<label class="${f.length<3?"f":""}">${l}<input name="${k}" type="${t||"text"}" ${r?"required":""}></label>`).join("")}${n=="grower"?`<label class="f">Service area (cities/pincodes you deliver to)<textarea name="area" rows="3" required></textarea></label>`:""}<button class="btn p f">${btn}</button></form>`}
+$("#gf").innerHTML=form("grower",[["name","Your name",1],["farm","Farm / business name",1],["city","City",1],["phone","Phone",1],["email","Email",1,"email"],["varieties","Varieties you grow",1]],"","Apply to sell");
+$("#nf").innerHTML=form("newsletter",[["email","Email address",1,"email"]],"","Subscribe");
+document.addEventListener("submit",async e=>{const f=e.target.closest("form[data-n]");if(!f)return;e.preventDefault();const d=new URLSearchParams(new FormData(f));d.set("form-name",f.dataset.n);if(f.dataset.n=="enquiry")d.set("items",cart.map(i=>PRODUCTS.find(p=>p.id==i).variety).join(", "));
+try{const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:d.toString()});if(!r.ok)throw 0;f.outerHTML='<p class="ok" role="status">Thank you — we have received your submission.</p>'}catch(_){f.insertAdjacentHTML("beforeend",'<p class="f" style="color:#ffb4a0" role="alert">Could not send. Please try again.</p>')}});
+document.addEventListener("click",e=>{const c=e.target.closest("[data-c]"),v=e.target.closest("[data-v]"),a=e.target.closest("[data-add]");
+if(c){sel=c.dataset.c;shop()}if(v){sel=v.dataset.v;shop();location.hash="shop"}if(a){cart.push(a.dataset.add);shop()}if(e.target.closest("#nav a"))$("#nav").classList.remove("o")});
+$("#bg").onclick=()=>{const o=$("#nav").classList.toggle("o");$("#bg").setAttribute("aria-expanded",o)};
+shop();
+</script></body></html>
